@@ -6,4 +6,9 @@ on:
 jobs:
   main:
     uses: ./.github/workflows/main.yml
-    secrets: inherit
+    permissions:
+      id-token: write
+      contents: write
+      attestations: write
+      artifact-metadata: write
+      packages: write
